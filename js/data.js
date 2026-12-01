@@ -15,11 +15,11 @@ window.CV_DATA = {
     
 
   contact: {
-    email: "ibnurijalalqodri@gmail.com",
+    email: "ibnurijal.qodri@gmail.com",
     phone: "085773275428",          // dipakai di CV ATS
     wa: "6285773275428",            // dipakai untuk tombol WhatsApp (format internasional)
     instagram: "qodr.19",
-    linkedin: "https://www.linkedin.com/in/ibnu-rijal-8b731b308",
+    linkedin: "https://www.linkedin.com/in/ibnu-rijal-al-qodri-986114452",
     linkedinShort: "linkedin.com/in/ibnu-rijal-8b731b308"
   },
 
@@ -156,8 +156,8 @@ window.CV_DATA = {
       url: ""
     },
     {
-      title: "CV Interaktif (halaman ini)",
-      desc: "CV berbentuk web yang responsif, punya mode gelap, dan bisa diunduh sebagai CV Kreatif maupun CV ATS.",
+      title: "Interactive Resume (halaman ini)",
+      desc: "Resume berbentuk web yang responsif, punya mode gelap, dan bisa diunduh sebagai CV Kreatif maupun CV ATS.",
       tags: ["HTML5", "CSS3", "JavaScript"],
       url: ""
     }
